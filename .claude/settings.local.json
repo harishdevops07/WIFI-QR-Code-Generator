@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(cd \"F:\\\\KODEKLOUD PROJECTS\\\\WIFI-QR-Code-Generator-main\"; Get-ChildItem -Recurse | Where-Object {$_.PSIsContainer} | Select-Object -First 30 FullName | Sort-Object FullName)",
+      "Bash(gh api *)",
+      "Bash(gh auth *)"
+    ]
+  }
+}
